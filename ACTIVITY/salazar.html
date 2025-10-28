@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SALAZAR PORTFOLIO</title> 
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #3498db, #2980b9); 
+      color: white;
+    }
+
+    .navbar {
+      background-color: #031683;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 15px 0;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      position: sticky; 
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      margin: 0 5px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .navbar a:hover {
+      background-color: #5dade2;
+      border-radius: 8px;
+      transform: scale(1.05);
+    }
+
+    .intro {
+      text-align: center;
+      padding: 50px 20px 20px 20px;
+    }
+
+    .intro img {
+      width: 200px;
+      height: 260px;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-bottom: 20px;
+    }
+
+    .intro h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    .intro p {
+      font-size: 20px;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .skills {
+      text-align: center;
+      margin: 50px 20px;
+    }
+
+    .skills h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    .skill-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .skill-item {
+      background-color: rgba(0,0,0,0.3);
+      padding: 15px 25px;
+      border-radius: 12px;
+      font-size: 18px;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .skill-item:hover {
+      background-color: rgba(0,0,0,0.5);
+      transform: translateY(-5px);
+    }
+
+    .experience {
+      text-align: center;
+      margin: 50px 20px;
+    }
+
+    .experience h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    .experience-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .experience-item {
+      background-color: rgba(0,0,0,0.3);
+      padding: 20px;
+      border-radius: 12px;
+      width: 300px;
+      transition: transform 0.3s, background-color 0.3s;
+      text-align: left;
+    }
+
+    .experience-item:hover {
+      background-color: rgba(0,0,0,0.5);
+      transform: translateY(-5px);
+    }
+
+    .experience-item h3 {
+      margin: 0 0 10px 0;
+    }
+
+    .experience-item p {
+      margin: 5px 0;
+      font-size: 16px;
+      color: #e0e0e0;
+    }
+
+    @media screen and (max-width: 600px) {
+      .intro h1 {
+        font-size: 36px;
+      }
+      .intro p {
+        font-size: 16px;
+      }
+      .skills h2, .experience h2 {
+        font-size: 28px;
+      }
+      .skill-list, .experience-list {
+        flex-direction: column;
+        align-items: center;
+      }
+      .experience-item {
+        width: 90%;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="salazar.html">SALAZAR</a>
+    <a href="rabino.html">RABINO</a>
+    <a href="retuta.html">RETUTA</a>
+    <a href="gonzales.html">GONZALES</a>
+  </div>
+
+  <div class="intro">
+    <img src="salazar.jpg" alt="Profile Picture of Gonzales">
+    <h1>SALAZAR, SHEILA MAE </h1>
+    <p>Hi! I’m Salazar Sheila Mae, a passionate Bachelor of Science in Information Technology student. I love exploring web development, learning new technologies, and creating functional and beautiful digital projects. This portfolio showcases my skills, interests, and work.</p>
+  </div>
+
+  <div class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+      <div class="skill-item">GOOD LISTENING/ACTIVE LISTENING</div>
+      <div class="skill-item">CREATIVE</div>
+      <div class="skill-item">WILLINGNESS TO LEARN</div>
+      <div class="skill-item">COMMUNICATION</div>
+      <div class="skill-item">CREITICAL THIKING</div>
+      <div class="skill-item">OBSERVANT</div>
+    </div>
+  </div>
+
+  <div class="experience">
+    <h2>My Experience</h2>
+    <div class="experience-list">
+      <div class="experience-item">
+        <h3>Immersion in Bureau of fire protection</h3>
+      <p>Learning some BFP skills like Fire Fighting, Fire Hose Throwing, Fire Hose Recovery, Fire Hose Connection, Body Rappel, Command Crawl, Zero Visibility, and Ladder Raise</p>
+      </div>
+      <div class="experience-item">
+        <h3>Freelance Graphic Designer</h3>
+        <p>Self-Employed</p>
+        <h3>Joining Pageants</h3>
+        <p>I join pageant in Binibining San Leon and Mrs. UEP 2024.</p>
+      </div>
+    
+    </div>
+  </div>
+
+</body>
+</html>
